@@ -1,0 +1,214 @@
+.navbar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(29, 29, 31);
+    colour: white;
+    padding: 30px;
+    margin-top: 0%;
+
+}
+a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+}
+.fa-apple {
+    color: white;
+    font-size: 24px;
+}
+.fa-magnifying-glass {
+    color: white;
+    font-size: 18px;
+}
+.fa-cart-shopping {
+    color: white;
+    font-size: 18px;
+}
+.iphone17section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0px;
+    margin-left: 0px;
+}
+
+.learnmorebutton  {
+     position: absolute;
+  top: 50%;
+  left: 40%;
+  background-color: darkblue;
+  align-items: center;
+  color: white;
+  font-size: 16px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+}
+.buybutton  {
+        position: absolute;
+    top: 50%;
+    left: 52%;
+    background-color: white;
+    align-items: center;
+    color: darkblue;
+    font-size: 16px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+}
+.learnmorebutton:hover {
+    background-color: white;
+    color: darkblue;
+}
+
+.buybutton:hover {
+    background-color: darkblue;
+    color: white;
+}
+.iphoneairsection {
+    display: flex;
+    background-color: grey;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    margin-left: 0px;
+}
+.air {
+    position: absolute;
+    top: 1150px;
+    left: 38%;
+    font-size: 40px;
+}
+.buyiphoneair  {
+    position: absolute;
+    top: 1280px;
+    left: 40%;
+    background-color: darkblue;
+    align-items: center;
+    color: white;
+    font-size: 16px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    border-color: darkblue;
+}
+.buyiphoneair:hover {
+    background-color: white;
+    color: darkblue;
+}
+.learnmoreiphoneair  {
+    position: absolute;
+    top: 1280px;
+    left: 48%;
+    background-color: white;
+    align-items: center;
+    color: darkblue;
+    font-size: 16px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+}
+.learnmoreiphoneair:hover {
+    background-color: darkblue;
+    color: white;
+}
+.MacbookPro
+{
+    display: flex;
+    background-color: lightgrey;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 0px;
+}
+.macbookpro
+{
+    position: absolute;
+    top: 1970px;
+    left: 38%;
+    font-size: 40px;
+}
+.learnmoremacbookpro  {
+    position: absolute;
+    top: 2110px;
+    left: 40%;
+    background-color: darkblue;
+    align-items: center;
+    color: white;
+    font-size: 16px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+}
+.learnmoremacbookpro:hover {
+    background-color: white;
+    color: darkblue;
+}
+.buymacbookpro  {
+    position: absolute;
+    top: 2110px;
+    left: 52%;
+    background-color: white;
+    align-items: center;
+    color: darkblue;
+    font-size: 16px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+}
+.buymacbookpro:hover {
+    background-color: darkblue;
+    color: white;
+}
+.watchseries
+{
+    display: flex;
+    width: 50%;
+    
+    background-color: black;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 0px;
+}
+.watch
+{
+    position: absolute;
+    top: 2780px;
+    left: 35%;
+    font-size: 40px;
+}
+.learnmorewatchseries  {
+    position: absolute;
+    top: 2890px;
+    left: 40%;
+    background-color: darkblue;
+    align-items: center;
+    color: white;
+    font-size: 16px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+}
+.buywatchseries  {
+    position: absolute;
+    top: 2890px;
+    left: 52%;
+    background-color: white;
+    align-items: center;
+    color: darkblue;
+    font-size: 16px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+}
+.buywatchseries:hover {
+    background-color: darkblue;
+    color: white;
+}
+.learnmorewatchseries:hover {
+    background-color: white;
+    color: darkblue;
+}
